@@ -17,9 +17,7 @@ a,li,button {
    
 
 }
-nav {
-    order: 1;
-}
+
 .nav-links li {
     display: inline-block;
     padding: 0px 20px;
@@ -31,20 +29,20 @@ header {
     align-items: center;
     padding: 10px 5%;
     border-bottom: 1ps solid #24252f;
-    box-shadow: 0px 10px 22px 3px;
+    box-shadow: 0px 0px 22px;
 }
 .logo {
     width: 100px;
     height: 100px;
     cursor: pointer;
-    margin-left: auto;
-    order:3;
+    
 }
 .nav-links li a{
     transition: all 0.3s ease 0s;
 }
 .nav-links li a:hover{
     color: #0088a9;
+    text-shadow: 0px 0px 15px;
 }
 button {
   padding: 9px 25px;
@@ -53,14 +51,13 @@ button {
   border: none;
   border-radius: 50px;
   transition: all 0.3 ease 0s;
-  margin-left: 20px;
+  /* margin-left: 20px; */
 }
 button:hover{
     background-color: rgba(0, 136, 169, 0.8);
 }
-.cts {
-   order: 2; 
-}
+
+
 .test {
     background-color: hotpink;
     color: black;
